@@ -1,0 +1,405 @@
+{
+  "Tournament": {
+    "Date": "2026-12-05T16:00:00Z",
+    "Name": "Standard RCQ - F2F Tour Montreal",
+    "Uri": "https://melee.gg/Tournament/View/514678"
+  },
+  "Decks": [
+    {
+      "Date": null,
+      "Player": "Dorian Dumez",
+      "Result": "4th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/69080898-ee3f-46a1-89a8-b51701071787",
+      "Mainboard": [],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "psdelver",
+      "Result": "7th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/d90da07a-12b6-4695-b43c-b51701079a25",
+      "Mainboard": [],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "Moustawott",
+      "Result": "22th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/ad341260-5c31-4883-9538-b51701074e2d",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Armored Armadillo"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ethereal Armor"
+        },
+        {
+          "Count": 3,
+          "CardName": "Gleaming Bastion"
+        },
+        {
+          "Count": 4,
+          "CardName": "Hallowed Fountain"
+        },
+        {
+          "Count": 5,
+          "CardName": "Island"
+        },
+        {
+          "Count": 4,
+          "CardName": "No More Lies"
+        },
+        {
+          "Count": 1,
+          "CardName": "Optimistic Scavenger"
+        },
+        {
+          "Count": 8,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 3,
+          "CardName": "S.H.I.E.L.D. Spy Kit"
+        },
+        {
+          "Count": 4,
+          "CardName": "Shardmage's Rescue"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sheltered by Ghosts"
+        },
+        {
+          "Count": 4,
+          "CardName": "Skyward Spider"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sleep-Cursed Faerie"
+        },
+        {
+          "Count": 4,
+          "CardName": "Spell Pierce"
+        },
+        {
+          "Count": 4,
+          "CardName": "Super Intelligence"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Day of Judgment"
+        },
+        {
+          "Count": 3,
+          "CardName": "Disdainful Stroke"
+        },
+        {
+          "Count": 2,
+          "CardName": "Pinnacle Starcage"
+        },
+        {
+          "Count": 2,
+          "CardName": "Rest in Peace"
+        },
+        {
+          "Count": 4,
+          "CardName": "Seam Rip"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Snare"
+        }
+      ]
+    },
+    {
+      "Date": null,
+      "Player": "JohnyLongYam",
+      "Result": "24th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/6fd0b1b9-5d89-4308-b09e-b51701069f05",
+      "Mainboard": [],
+      "Sideboard": []
+    }
+  ],
+  "Rounds": null,
+  "Standings": [
+    {
+      "Rank": 1,
+      "Player": "AIZENMACK",
+      "Points": 10,
+      "Wins": 6,
+      "Losses": 1,
+      "Draws": 1,
+      "OMWP": 0.6,
+      "GWP": 0.5833333,
+      "OGWP": 0.5483683
+    },
+    {
+      "Rank": 2,
+      "Player": "Maxime Auger",
+      "Points": 13,
+      "Wins": 6,
+      "Losses": 1,
+      "Draws": 1,
+      "OMWP": 0.68,
+      "GWP": 0.75,
+      "OGWP": 0.6090909
+    },
+    {
+      "Rank": 3,
+      "Player": "AnthonyTrepanier",
+      "Points": 13,
+      "Wins": 5,
+      "Losses": 1,
+      "Draws": 1,
+      "OMWP": 0.5466667,
+      "GWP": 0.75,
+      "OGWP": 0.5319347
+    },
+    {
+      "Rank": 4,
+      "Player": "Dorian Dumez",
+      "Points": 10,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.56,
+      "GWP": 0.5833333,
+      "OGWP": 0.5185148
+    },
+    {
+      "Rank": 5,
+      "Player": "Justin Lauzon",
+      "Points": 10,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.5733333,
+      "GWP": 0.5833333,
+      "OGWP": 0.5276923
+    },
+    {
+      "Rank": 6,
+      "Player": "Sacha365",
+      "Points": 10,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.54,
+      "GWP": 0.5833333,
+      "OGWP": 0.5193939
+    },
+    {
+      "Rank": 7,
+      "Player": "psdelver",
+      "Points": 10,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.5333333,
+      "GWP": 0.5833333,
+      "OGWP": 0.5109524
+    },
+    {
+      "Rank": 8,
+      "Player": "JohnsonDibbles",
+      "Points": 10,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.4266667,
+      "GWP": 0.5714286,
+      "OGWP": 0.45
+    },
+    {
+      "Rank": 9,
+      "Player": "Dyl011",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.6,
+      "GWP": 0.5833333,
+      "OGWP": 0.5815851
+    },
+    {
+      "Rank": 10,
+      "Player": "Alex Bartlett",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5666667,
+      "GWP": 0.5454545,
+      "OGWP": 0.5512821
+    },
+    {
+      "Rank": 11,
+      "Player": "Larzakj",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5066667,
+      "GWP": 0.5384615,
+      "OGWP": 0.4970862
+    },
+    {
+      "Rank": 12,
+      "Player": "Bryan Blouin",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.46,
+      "GWP": 0.6,
+      "OGWP": 0.4483683
+    },
+    {
+      "Rank": 13,
+      "Player": "SyuLater",
+      "Points": 7,
+      "Wins": 2,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.5733333,
+      "GWP": 0.4545455,
+      "OGWP": 0.5637529
+    },
+    {
+      "Rank": 14,
+      "Player": "MaximeChartier",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5666667,
+      "GWP": 0.5384615,
+      "OGWP": 0.5375
+    },
+    {
+      "Rank": 15,
+      "Player": "TyRaL0",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.55,
+      "GWP": 0.5384615,
+      "OGWP": 0.5066392
+    },
+    {
+      "Rank": 16,
+      "Player": "Yisas",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.55,
+      "GWP": 0.3636364,
+      "OGWP": 0.5197344
+    },
+    {
+      "Rank": 17,
+      "Player": "KonekoSama0",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5333333,
+      "GWP": 0.4615385,
+      "OGWP": 0.507013
+    },
+    {
+      "Rank": 18,
+      "Player": "Vincent Thibeault",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.4833333,
+      "GWP": 0.5,
+      "OGWP": 0.4684524
+    },
+    {
+      "Rank": 19,
+      "Player": "Skully",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.4,
+      "GWP": 0.4166667,
+      "OGWP": 0.4108225
+    },
+    {
+      "Rank": 20,
+      "Player": "David Scharing",
+      "Points": 4,
+      "Wins": 1,
+      "Losses": 3,
+      "Draws": 1,
+      "OMWP": 0.52,
+      "GWP": 0.3636364,
+      "OGWP": 0.4998834
+    },
+    {
+      "Rank": 21,
+      "Player": "RobinGelinas",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.6777778,
+      "GWP": 0.3333333,
+      "OGWP": 0.6071429
+    },
+    {
+      "Rank": 22,
+      "Player": "Moustawott",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5833333,
+      "GWP": 0.3333333,
+      "OGWP": 0.5596695
+    },
+    {
+      "Rank": 23,
+      "Player": "VolkeR",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5166667,
+      "GWP": 0.4,
+      "OGWP": 0.5096154
+    },
+    {
+      "Rank": 24,
+      "Player": "JohnyLongYam",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 4,
+      "Draws": 0,
+      "OMWP": 0.46,
+      "GWP": 0.3571429,
+      "OGWP": 0.4393939
+    },
+    {
+      "Rank": 25,
+      "Player": "gonmillan",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 4,
+      "Draws": 0,
+      "OMWP": 0.4166667,
+      "GWP": 0.3333333,
+      "OGWP": 0.4434524
+    }
+  ]
+}
