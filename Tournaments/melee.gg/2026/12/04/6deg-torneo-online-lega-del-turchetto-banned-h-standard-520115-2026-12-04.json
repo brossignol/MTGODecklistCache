@@ -1,0 +1,1008 @@
+{
+  "Tournament": {
+    "Date": "2026-12-04T21:00:00Z",
+    "Name": "6° torneo online lega del Turchetto banned H",
+    "Uri": "https://melee.gg/Tournament/View/520115"
+  },
+  "Decks": [
+    {
+      "Date": null,
+      "Player": "thomaserapreso",
+      "Result": "1st Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/c33072f6-1545-470c-8131-b516014ec8ab",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Air Balloon MEG 166"
+        },
+        {
+          "Count": 5,
+          "CardName": "Basic {W} Energy CIN 124"
+        },
+        {
+          "Count": 2,
+          "CardName": "Boss's Orders PR-SW 251"
+        },
+        {
+          "Count": 2,
+          "CardName": "Brock's Scouting JTG 179"
+        },
+        {
+          "Count": 1,
+          "CardName": "Bubbly {W} Energy CRI 84"
+        },
+        {
+          "Count": 1,
+          "CardName": "Bubbly {W} Energy DLR 132"
+        },
+        {
+          "Count": 3,
+          "CardName": "Frillish DLR 27"
+        },
+        {
+          "Count": 4,
+          "CardName": "Hilda WHT 171"
+        },
+        {
+          "Count": 2,
+          "CardName": "Ignition Energy PFL 124"
+        },
+        {
+          "Count": 3,
+          "CardName": "Jellicent DLR 28"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lillie's Determination MEG 184"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mega Froslass ex ASC 275"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mega Starmie ex POR 118"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meowth ex POR 121"
+        },
+        {
+          "Count": 4,
+          "CardName": "Poké Pad POR 113"
+        },
+        {
+          "Count": 2,
+          "CardName": "Pokégear 3.0 UNB 233"
+        },
+        {
+          "Count": 4,
+          "CardName": "Snorunt ASC 227"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 113"
+        },
+        {
+          "Count": 4,
+          "CardName": "Staryu POR 20"
+        },
+        {
+          "Count": 2,
+          "CardName": "Surfing Beach CRI 114"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ultra Ball ASC 264"
+        },
+        {
+          "Count": 3,
+          "CardName": "Wally's Compassion MEG 186"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "empoli20",
+      "Result": "2nd Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/f9be8514-936d-4507-8381-b51500a48c51",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Basic {G} Energy EVO 91"
+        },
+        {
+          "Count": 1,
+          "CardName": "Basic {G} Energy SVALT 112"
+        },
+        {
+          "Count": 2,
+          "CardName": "Basic {L} Energy Energy 12"
+        },
+        {
+          "Count": 2,
+          "CardName": "Brave Bangle PBL 104"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Search POR 72"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Switch PBL 107"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Switch ROS 109"
+        },
+        {
+          "Count": 3,
+          "CardName": "Lillie's Determination MEG 184"
+        },
+        {
+          "Count": 2,
+          "CardName": "Poké Pad POR 113"
+        },
+        {
+          "Count": 1,
+          "CardName": "Prism Tower CRI 111"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sacred Ash POR 115"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 113"
+        },
+        {
+          "Count": 4,
+          "CardName": "Team Rocket's Ariana DRI 237"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Articuno DRI 51"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Chingling DRI 85"
+        },
+        {
+          "Count": 4,
+          "CardName": "Team Rocket's Energy DRI 182"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Factory ASC 203"
+        },
+        {
+          "Count": 3,
+          "CardName": "Team Rocket's Giovanni DRI 238"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Kangaskhan ex ASC 162"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Mewtwo ex DRI 240"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Petrel DRI 226"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Proton DRI 227"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Sneasel DRI 128"
+        },
+        {
+          "Count": 4,
+          "CardName": "Team Rocket's Spidops DRI 187"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Tarountula ASC 18"
+        },
+        {
+          "Count": 3,
+          "CardName": "Team Rocket's Tarountula DRI 19"
+        },
+        {
+          "Count": 4,
+          "CardName": "Team Rocket's Transceiver ASC 263"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Wobbuffet PR-SV 203"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Zapdos DRI 70"
+        },
+        {
+          "Count": 3,
+          "CardName": "Ultra Ball 30C 128"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "Shankusu",
+      "Result": "3rd Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/248b2793-60c2-4edd-a15e-b516014f967c",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Basic {R} Energy Energy 46"
+        },
+        {
+          "Count": 3,
+          "CardName": "Basic {R} Energy EVO 92"
+        },
+        {
+          "Count": 1,
+          "CardName": "Basic {R} Energy FST 284"
+        },
+        {
+          "Count": 1,
+          "CardName": "Basic {R} Energy SVALT 113"
+        },
+        {
+          "Count": 1,
+          "CardName": "Basic {R} Energy SVE 2"
+        },
+        {
+          "Count": 1,
+          "CardName": "Battle Cage PFL 116"
+        },
+        {
+          "Count": 1,
+          "CardName": "Boss's Orders LOR-TG 24"
+        },
+        {
+          "Count": 2,
+          "CardName": "Brock's Scouting JTG 179"
+        },
+        {
+          "Count": 4,
+          "CardName": "Charmander PFL 11"
+        },
+        {
+          "Count": 2,
+          "CardName": "Charmeleon PFL 12"
+        },
+        {
+          "Count": 1,
+          "CardName": "Dawn PFL 129"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Retrieval CRI 108"
+        },
+        {
+          "Count": 1,
+          "CardName": "Firebreather PFL 119"
+        },
+        {
+          "Count": 3,
+          "CardName": "Hilda WHT 171"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ho-Oh CRI 10"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ignition Energy PFL 124"
+        },
+        {
+          "Count": 1,
+          "CardName": "Judge SIT-TG 25"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lillie's Determination MEG 184"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Charizard X ex PFL 130"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mega Charizard Y ex ASC 22"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mega Kangaskhan ex MEG 182"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mega Signal MEG 171"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meowth ex POR 121"
+        },
+        {
+          "Count": 1,
+          "CardName": "Moltres PFL 14"
+        },
+        {
+          "Count": 2,
+          "CardName": "Oricorio ex MEP 24"
+        },
+        {
+          "Count": 1,
+          "CardName": "Poké Pad POR 113"
+        },
+        {
+          "Count": 2,
+          "CardName": "Rare Candy GRI 165"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sacred Ash POR 115"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 113"
+        },
+        {
+          "Count": 3,
+          "CardName": "Switch MEW 206"
+        },
+        {
+          "Count": 2,
+          "CardName": "Talonflame ex DLR 124"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Petrel DRI 226"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ultra Ball BRS 186"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "AlEnea17",
+      "Result": "4th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/51380af3-c4ba-46e1-a488-b51500993c94",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Air Balloon BLK 79"
+        },
+        {
+          "Count": 6,
+          "CardName": "Basic {D} Energy MEE 7"
+        },
+        {
+          "Count": 3,
+          "CardName": "Boss's Orders MEG 114"
+        },
+        {
+          "Count": 1,
+          "CardName": "Brock's Scouting JTG 146"
+        },
+        {
+          "Count": 1,
+          "CardName": "Dawn PFL 87"
+        },
+        {
+          "Count": 2,
+          "CardName": "Gwynn PBL 78"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lillie's Determination MEG 119"
+        },
+        {
+          "Count": 3,
+          "CardName": "Marnie's Grimmsnarl ex DRI 136"
+        },
+        {
+          "Count": 3,
+          "CardName": "Marnie's Impidimp DRI 134"
+        },
+        {
+          "Count": 2,
+          "CardName": "Marnie's Morgrem DRI 135"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meowth ex POR 62"
+        },
+        {
+          "Count": 1,
+          "CardName": "Morpeko DLR 70"
+        },
+        {
+          "Count": 4,
+          "CardName": "Poké Pad ASC 198"
+        },
+        {
+          "Count": 1,
+          "CardName": "Pokégear 3.0 SVI 186"
+        },
+        {
+          "Count": 2,
+          "CardName": "Rare Candy MEG 125"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sacred Ash DRI 168"
+        },
+        {
+          "Count": 1,
+          "CardName": "Shaymin DRI 10"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 82"
+        },
+        {
+          "Count": 4,
+          "CardName": "Spikemuth Gym DRI 169"
+        },
+        {
+          "Count": 3,
+          "CardName": "Team Rocket's Crobat ex DRI 122"
+        },
+        {
+          "Count": 3,
+          "CardName": "Team Rocket's Energy ASC 217"
+        },
+        {
+          "Count": 4,
+          "CardName": "Team Rocket's Golbat DRI 121"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Petrel DRI 176"
+        },
+        {
+          "Count": 4,
+          "CardName": "Team Rocket's Zubat DRI 120"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ultra Ball SVI 196"
+        },
+        {
+          "Count": 1,
+          "CardName": "Yveltal MEG 88"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "Chrycapo10",
+      "Result": "5th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/ae82dc82-e7d3-4b8d-84c8-b51500c9dcb3",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Adventure Lantern DLR 126"
+        },
+        {
+          "Count": 2,
+          "CardName": "Adventure Lantern DLR 90"
+        },
+        {
+          "Count": 2,
+          "CardName": "Articuno 30C 132"
+        },
+        {
+          "Count": 1,
+          "CardName": "Azurill DLR 115"
+        },
+        {
+          "Count": 7,
+          "CardName": "Basic {L} Energy MEE 12"
+        },
+        {
+          "Count": 8,
+          "CardName": "Basic {R} Energy MEE 10"
+        },
+        {
+          "Count": 2,
+          "CardName": "Basic {W} Energy MEE 11"
+        },
+        {
+          "Count": 1,
+          "CardName": "Battle Cage PFL 116"
+        },
+        {
+          "Count": 2,
+          "CardName": "Boss's Orders ASC 256"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Recycler POR 108"
+        },
+        {
+          "Count": 4,
+          "CardName": "Energy Switch PBL 107"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ethan's Ho-Oh ex DRI 230"
+        },
+        {
+          "Count": 1,
+          "CardName": "Judge DRI 222"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lillie's Determination MEG 184"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mega Rayquaza ex DLR 84"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Signal MEG 121"
+        },
+        {
+          "Count": 2,
+          "CardName": "Moltres 30C 130"
+        },
+        {
+          "Count": 4,
+          "CardName": "Poké Pad POR 113"
+        },
+        {
+          "Count": 2,
+          "CardName": "Pokégear 3.0 UNB 233"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 113"
+        },
+        {
+          "Count": 2,
+          "CardName": "Talonflame ex DLR 124"
+        },
+        {
+          "Count": 3,
+          "CardName": "Team Rocket's Petrel DRI 226"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Transceiver ASC 263"
+        },
+        {
+          "Count": 1,
+          "CardName": "Wally's Compassion MEG 186"
+        },
+        {
+          "Count": 2,
+          "CardName": "Zapdos 30C 133"
+        },
+        {
+          "Count": 2,
+          "CardName": "Zinnia's Trust DLR 140"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "fpinna",
+      "Result": "6th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/ef38eb0e-98ca-4dfc-a153-b5150141f154",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Air Balloon SSH 213"
+        },
+        {
+          "Count": 8,
+          "CardName": "Basic {P} Energy MEE 5"
+        },
+        {
+          "Count": 3,
+          "CardName": "Boss's Orders PAL 265"
+        },
+        {
+          "Count": 2,
+          "CardName": "Brock's Scouting JTG 179"
+        },
+        {
+          "Count": 1,
+          "CardName": "Clefairy POR 94"
+        },
+        {
+          "Count": 1,
+          "CardName": "Elgyem BLK 120"
+        },
+        {
+          "Count": 1,
+          "CardName": "Frillish WHT 126"
+        },
+        {
+          "Count": 3,
+          "CardName": "Golett DLR 46"
+        },
+        {
+          "Count": 2,
+          "CardName": "Hilda WHT 171"
+        },
+        {
+          "Count": 2,
+          "CardName": "Judge SIT-TG 25"
+        },
+        {
+          "Count": 1,
+          "CardName": "Jynx PBL 32"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lillie's Clefairy ex ASC 280"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lillie's Determination MEG 169"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lillie's Pearl JTG 151"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Golurk ex DLR 122"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Golurk ex DLR 137"
+        },
+        {
+          "Count": 2,
+          "CardName": "Meowth ex POR 121"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mew ex 30C 152"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mew ex 30C 158"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mystery Garden MEG 172"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 113"
+        },
+        {
+          "Count": 1,
+          "CardName": "Switch MEW 206"
+        },
+        {
+          "Count": 1,
+          "CardName": "Team Rocket's Chingling DRI 85"
+        },
+        {
+          "Count": 4,
+          "CardName": "Telepathic {P} Energy POR 88"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ultra Ball BRS 186"
+        },
+        {
+          "Count": 1,
+          "CardName": "Unown 30C 72"
+        },
+        {
+          "Count": 4,
+          "CardName": "Wondrous Patch POR 117"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "Aimo",
+      "Result": "7th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/e6e8bee5-68ae-44ff-9661-b51500fcb8fd",
+      "Mainboard": [
+        {
+          "Count": 7,
+          "CardName": "Basic {M} Energy MEE 8"
+        },
+        {
+          "Count": 7,
+          "CardName": "Basic {P} Energy MEE 5"
+        },
+        {
+          "Count": 2,
+          "CardName": "Boss's Orders MEG 114"
+        },
+        {
+          "Count": 2,
+          "CardName": "Brock's Scouting JTG 146"
+        },
+        {
+          "Count": 3,
+          "CardName": "Dawn PFL 87"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Recycler DRI 164"
+        },
+        {
+          "Count": 1,
+          "CardName": "Energy Search POR 72"
+        },
+        {
+          "Count": 2,
+          "CardName": "Frillish WHT 44"
+        },
+        {
+          "Count": 1,
+          "CardName": "Genesect ex BLK 67"
+        },
+        {
+          "Count": 2,
+          "CardName": "Hilda WHT 84"
+        },
+        {
+          "Count": 2,
+          "CardName": "Jellicent ex WHT 45"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lillie's Determination MEG 119"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Diancie ex PFL 41"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Mawile ex MEG 94"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mega Skarmory ex POR 55"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meowth ex POR 62"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mew ex 30C 66"
+        },
+        {
+          "Count": 3,
+          "CardName": "Poké Pad POR 81"
+        },
+        {
+          "Count": 2,
+          "CardName": "Rare Candy MEG 125"
+        },
+        {
+          "Count": 3,
+          "CardName": "Steven's Beldum DRI 143"
+        },
+        {
+          "Count": 3,
+          "CardName": "Steven's Metagross ex DRI 145"
+        },
+        {
+          "Count": 2,
+          "CardName": "Steven's Metang DRI 144"
+        },
+        {
+          "Count": 2,
+          "CardName": "Switch MEG 130"
+        },
+        {
+          "Count": 2,
+          "CardName": "Team Rocket's Petrel DRI 176"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ultra Ball MEG 131"
+        }
+      ],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "giack86",
+      "Result": "8th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/f8879193-fc6a-4662-bd51-b51500d08998",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Adventure Lantern DLR 90"
+        },
+        {
+          "Count": 5,
+          "CardName": "Basic {L} Energy MEE 4"
+        },
+        {
+          "Count": 11,
+          "CardName": "Basic {R} Energy MEE 2"
+        },
+        {
+          "Count": 1,
+          "CardName": "Blowtorch PFL 86"
+        },
+        {
+          "Count": 2,
+          "CardName": "Boss's Orders ASC 183"
+        },
+        {
+          "Count": 2,
+          "CardName": "Brock's Scouting JTG 146"
+        },
+        {
+          "Count": 4,
+          "CardName": "Energy Switch MEG 115"
+        },
+        {
+          "Count": 2,
+          "CardName": "Ethan's Ho-Oh ex DRI 39"
+        },
+        {
+          "Count": 2,
+          "CardName": "Judge POR 76"
+        },
+        {
+          "Count": 2,
+          "CardName": "Legendary Pyroduct DLR 94"
+        },
+        {
+          "Count": 2,
+          "CardName": "Legendary Pyroduct DLR 95"
+        },
+        {
+          "Count": 3,
+          "CardName": "Lillie's Determination MEG 119"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mega Audino ex ASC 172"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mega Kangaskhan ex MEG 104"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mega Rayquaza ex DLR 84"
+        },
+        {
+          "Count": 2,
+          "CardName": "Meowth ex POR 62"
+        },
+        {
+          "Count": 1,
+          "CardName": "Special Red Card CRI 82"
+        },
+        {
+          "Count": 4,
+          "CardName": "Switch 30C 127"
+        },
+        {
+          "Count": 2,
+          "CardName": "Talonflame ex DLR 88"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ultra Ball 30C 128"
+        }
+      ],
+      "Sideboard": []
+    }
+  ],
+  "Rounds": null,
+  "Standings": [
+    {
+      "Rank": 1,
+      "Player": "thomaserapreso",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 0,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 1.0,
+      "OGWP": 0.5
+    },
+    {
+      "Rank": 2,
+      "Player": "empoli20",
+      "Points": 4,
+      "Wins": 1,
+      "Losses": 0,
+      "Draws": 1,
+      "OMWP": 0.5833333,
+      "GWP": 0.75,
+      "OGWP": 0.575
+    },
+    {
+      "Rank": 3,
+      "Player": "Shankusu",
+      "Points": 4,
+      "Wins": 1,
+      "Losses": 0,
+      "Draws": 1,
+      "OMWP": 0.5,
+      "GWP": 0.75,
+      "OGWP": 0.5416667
+    },
+    {
+      "Rank": 4,
+      "Player": "AlEnea17",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 1,
+      "Draws": 0,
+      "OMWP": 0.6666667,
+      "GWP": 0.5,
+      "OGWP": 0.6666667
+    },
+    {
+      "Rank": 5,
+      "Player": "Chrycapo10",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 1,
+      "Draws": 0,
+      "OMWP": 0.6666667,
+      "GWP": 0.5,
+      "OGWP": 0.6666667
+    },
+    {
+      "Rank": 6,
+      "Player": "fpinna",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 1,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.4,
+      "OGWP": 0.5416667
+    },
+    {
+      "Rank": 7,
+      "Player": "Aimo",
+      "Points": 0,
+      "Wins": 0,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5833333,
+      "GWP": 0.3333333,
+      "OGWP": 0.575
+    },
+    {
+      "Rank": 8,
+      "Player": "giack86",
+      "Points": 0,
+      "Wins": 0,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.3333333,
+      "OGWP": 0.5
+    }
+  ]
+}
