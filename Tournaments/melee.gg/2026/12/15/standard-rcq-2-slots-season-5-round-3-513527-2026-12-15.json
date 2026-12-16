@@ -1,0 +1,492 @@
+{
+  "Tournament": {
+    "Date": "2026-12-15T23:10:00Z",
+    "Name": "Standard RCQ (2 Slots) Season 5 Round 3",
+    "Uri": "https://melee.gg/Tournament/View/513527"
+  },
+  "Decks": [
+    {
+      "Date": null,
+      "Player": "JusB51",
+      "Result": "1st Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/54bdb0ab-1d34-4d8f-a3f4-b521017d4d6b",
+      "Mainboard": [],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "Beaudacious",
+      "Result": "3rd Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/1ad797c8-1344-4950-bf63-b521016fc5cc",
+      "Mainboard": [
+        {
+          "Count": 3,
+          "CardName": "Burst Lightning"
+        },
+        {
+          "Count": 4,
+          "CardName": "Eddymurk Crab"
+        },
+        {
+          "Count": 3,
+          "CardName": "Flow State"
+        },
+        {
+          "Count": 2,
+          "CardName": "Get Out"
+        },
+        {
+          "Count": 1,
+          "CardName": "Great Hall of the Biblioplex"
+        },
+        {
+          "Count": 4,
+          "CardName": "Hearth Elemental"
+        },
+        {
+          "Count": 2,
+          "CardName": "Impractical Joke"
+        },
+        {
+          "Count": 6,
+          "CardName": "Island"
+        },
+        {
+          "Count": 4,
+          "CardName": "Opt"
+        },
+        {
+          "Count": 4,
+          "CardName": "Prismari Charm"
+        },
+        {
+          "Count": 4,
+          "CardName": "Riverpyre Verge"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sleight of Hand"
+        },
+        {
+          "Count": 1,
+          "CardName": "Spell Pierce"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Snare"
+        },
+        {
+          "Count": 4,
+          "CardName": "Spirebluff Canal"
+        },
+        {
+          "Count": 4,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 1,
+          "CardName": "Stormcarved Coast"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sunderflock"
+        },
+        {
+          "Count": 1,
+          "CardName": "Three Steps Ahead"
+        },
+        {
+          "Count": 2,
+          "CardName": "Traumatic Critique"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Annul"
+        },
+        {
+          "Count": 1,
+          "CardName": "Avengers Disassembled"
+        },
+        {
+          "Count": 1,
+          "CardName": "Chandra, Torch of Defiance"
+        },
+        {
+          "Count": 3,
+          "CardName": "Colorstorm Stallion"
+        },
+        {
+          "Count": 1,
+          "CardName": "Flashfreeze"
+        },
+        {
+          "Count": 2,
+          "CardName": "Hydro-Man, Fluid Felon"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ill-Timed Explosion"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ral, Crackling Wit"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ruinous Rampage"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sear"
+        },
+        {
+          "Count": 1,
+          "CardName": "Spell Snare"
+        }
+      ]
+    },
+    {
+      "Date": null,
+      "Player": "Azeem Lyons",
+      "Result": "6th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/8e422f03-a3b5-47e4-8a93-b5210174fe34",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Burst Lightning"
+        },
+        {
+          "Count": 1,
+          "CardName": "Dalkovan Encampment"
+        },
+        {
+          "Count": 1,
+          "CardName": "Enduring Curiosity"
+        },
+        {
+          "Count": 3,
+          "CardName": "Erode"
+        },
+        {
+          "Count": 4,
+          "CardName": "Exalted Sunborn"
+        },
+        {
+          "Count": 3,
+          "CardName": "Floodfarm Verge"
+        },
+        {
+          "Count": 1,
+          "CardName": "Floodpits Drowner"
+        },
+        {
+          "Count": 1,
+          "CardName": "Fountainport"
+        },
+        {
+          "Count": 4,
+          "CardName": "Frostcliff Siege"
+        },
+        {
+          "Count": 4,
+          "CardName": "Hallowed Fountain"
+        },
+        {
+          "Count": 3,
+          "CardName": "Inspiring Vantage"
+        },
+        {
+          "Count": 1,
+          "CardName": "Island"
+        },
+        {
+          "Count": 3,
+          "CardName": "Molten Duplication"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 2,
+          "CardName": "Prismari Charm"
+        },
+        {
+          "Count": 1,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 2,
+          "CardName": "Rediscover the Way"
+        },
+        {
+          "Count": 3,
+          "CardName": "Riverpyre Verge"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sacred Foundry"
+        },
+        {
+          "Count": 4,
+          "CardName": "Stadium Headliner"
+        },
+        {
+          "Count": 4,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 4,
+          "CardName": "Stock Up"
+        },
+        {
+          "Count": 4,
+          "CardName": "Voice of Victory"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Clarion Conqueror"
+        },
+        {
+          "Count": 1,
+          "CardName": "Elspeth, Storm Slayer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Fire Magic"
+        },
+        {
+          "Count": 1,
+          "CardName": "Into the Flood Maw"
+        },
+        {
+          "Count": 1,
+          "CardName": "Negate"
+        },
+        {
+          "Count": 2,
+          "CardName": "Rest in Peace"
+        },
+        {
+          "Count": 2,
+          "CardName": "Restoration Magic"
+        },
+        {
+          "Count": 2,
+          "CardName": "Seam Rip"
+        },
+        {
+          "Count": 1,
+          "CardName": "Spell Pierce"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Theorist, Jace Beleren"
+        },
+        {
+          "Count": 1,
+          "CardName": "Torpor Orb"
+        }
+      ]
+    },
+    {
+      "Date": null,
+      "Player": "Stetson Hershey",
+      "Result": "7th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/ca4a9961-c0bf-4a47-9c48-b521017779a1",
+      "Mainboard": [],
+      "Sideboard": []
+    },
+    {
+      "Date": null,
+      "Player": "DavidM",
+      "Result": "11th Place",
+      "AnchorUri": "https://melee.gg/Decklist/View/2b9e8244-b7f9-48fa-8212-b5210176e0ca",
+      "Mainboard": [],
+      "Sideboard": []
+    }
+  ],
+  "Rounds": null,
+  "Standings": [
+    {
+      "Rank": 1,
+      "Player": "JusB51",
+      "Points": 11,
+      "Wins": 5,
+      "Losses": 0,
+      "Draws": 2,
+      "OMWP": 0.5866667,
+      "GWP": 0.5714286,
+      "OGWP": 0.5527306
+    },
+    {
+      "Rank": 2,
+      "Player": "Ryan Brubaker",
+      "Points": 11,
+      "Wins": 4,
+      "Losses": 1,
+      "Draws": 2,
+      "OMWP": 0.5333333,
+      "GWP": 0.6153846,
+      "OGWP": 0.5079365
+    },
+    {
+      "Rank": 3,
+      "Player": "Beaudacious",
+      "Points": 11,
+      "Wins": 3,
+      "Losses": 1,
+      "Draws": 2,
+      "OMWP": 0.4933333,
+      "GWP": 0.6944444,
+      "OGWP": 0.4778388
+    },
+    {
+      "Rank": 4,
+      "Player": "david Russo",
+      "Points": 10,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.5666667,
+      "GWP": 0.5,
+      "OGWP": 0.5415584
+    },
+    {
+      "Rank": 5,
+      "Player": "TStambaugh1",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5866667,
+      "GWP": 0.5833333,
+      "OGWP": 0.5246032
+    },
+    {
+      "Rank": 6,
+      "Player": "Azeem Lyons",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5166667,
+      "GWP": 0.6363636,
+      "OGWP": 0.4345238
+    },
+    {
+      "Rank": 7,
+      "Player": "Stetson Hershey",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.38,
+      "GWP": 0.5714286,
+      "OGWP": 0.3833333
+    },
+    {
+      "Rank": 8,
+      "Player": "Alex Yatsenko",
+      "Points": 7,
+      "Wins": 2,
+      "Losses": 2,
+      "Draws": 1,
+      "OMWP": 0.58,
+      "GWP": 0.5238095,
+      "OGWP": 0.5643468
+    },
+    {
+      "Rank": 9,
+      "Player": "James Leonard",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5333333,
+      "GWP": 0.4166667,
+      "OGWP": 0.470696
+    },
+    {
+      "Rank": 10,
+      "Player": "RobBeatty",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5166667,
+      "GWP": 0.5,
+      "OGWP": 0.4821429
+    },
+    {
+      "Rank": 11,
+      "Player": "DavidM",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5777778,
+      "GWP": 0.3333333,
+      "OGWP": 0.5608466
+    },
+    {
+      "Rank": 12,
+      "Player": "Alec Simmers",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 4,
+      "Draws": 0,
+      "OMWP": 0.5333333,
+      "GWP": 0.3333333,
+      "OGWP": 0.5304473
+    },
+    {
+      "Rank": 13,
+      "Player": "BraP43",
+      "Points": 3,
+      "Wins": 1,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5111111,
+      "GWP": 0.4285714,
+      "OGWP": 0.4761905
+    },
+    {
+      "Rank": 14,
+      "Player": "jenlaw23",
+      "Points": 0,
+      "Wins": 0,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5555556,
+      "GWP": 0.3333333,
+      "OGWP": 0.5384615
+    },
+    {
+      "Rank": 15,
+      "Player": "TheLizardKing",
+      "Points": 0,
+      "Wins": 0,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.55,
+      "GWP": 0.3333333,
+      "OGWP": 0.5416667
+    },
+    {
+      "Rank": 16,
+      "Player": "DerekS",
+      "Points": 0,
+      "Wins": 0,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.4666667,
+      "GWP": 0.3333333,
+      "OGWP": 0.4848485
+    }
+  ]
+}
